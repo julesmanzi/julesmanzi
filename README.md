@@ -1,14 +1,14 @@
 # Hi there, I'm Jules! 👋
 
 ## About Me
-I'm a passionate software developer with a love for coding and solving complex problems. I enjoy learning new technologies and continuously improving my skills. Welcome to my GitHub profile!
+IT Technician and Network Engineering student. CompTIA Security+ and CCNA certified. I build labs, break them, fix them, and document everything.
+
+Looking for: Network Admin / NOC / System Admin roles
 
 ## Skills
-- **Languages:** Python, JavaScript, Java, C++
-- **Frameworks/Libraries:** React, Node.js, Django, Flask
-- **Tools:** Git, Docker, Kubernetes, Jenkins
-- **Databases:** MySQL, PostgreSQL, MongoDB
-- **Cloud:** AWS, Azure, Google Cloud Platform
+•	Networking: TCP/IP, IP addressing, DNS, DHCP, VLANs, LAN connectivity, switches, routers, wireless access points, VPN setup, WatchGuard Firebox, Cat 5/Cat 6 cabling and cable testing, network diagrams
+•	Systems and Security: Active Directory (Group Policy, SSO, permissions), Azure (hybrid environment), Microsoft 365 admin center, MFA, file backups, security log review, Windows 10/11
+
 
 ## Projects
 Here are some of the projects I've been working on:
