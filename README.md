@@ -2,6 +2,7 @@
 
 ## About Me
 IT Technician and Network Engineering student. CompTIA Security+ and CCNA certified. I build labs, break them, fix them, and document everything.
+
 **Looking for:** Network Admin / NOC / Sys Admin roles
 
 ## Skills
