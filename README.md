@@ -6,8 +6,9 @@ IT Technician and Network Engineering student. CompTIA Security+ and CCNA certif
 Looking for: Network Admin / NOC / System Admin roles
 
 ## Skills
-•	Networking: TCP/IP, IP addressing, DNS, DHCP, VLANs, LAN connectivity, switches, routers, wireless access points, VPN setup, WatchGuard Firebox, Cat 5/Cat 6 cabling and cable testing, network diagrams
-•	Systems and Security: Active Directory (Group Policy, SSO, permissions), Azure (hybrid environment), Microsoft 365 admin center, MFA, file backups, security log review, Windows 10/11
+- **Networking:** TCP/IP, IP addressing, DNS, DHCP, VLANs, LAN connectivity, switches, routers, wireless access points, VPN setup, WatchGuard Firebox, Cat 5/Cat 6 cabling and cable testing,
+- **Systems & Security:** Active Directory (Group Policy, SSO, permissions), Azure (hybrid environment), Microsoft 365 admin center, MFA, file backups, security log review, Windows 10/11
+
 
 
 ## Projects
